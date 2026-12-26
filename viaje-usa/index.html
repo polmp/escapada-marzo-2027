@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07111d" />
+    <meta name="referrer" content="no-referrer" />
+    <title>USA Crossing 2027 · Planificador de rutas</title>
+    <link rel="icon" href="brand.svg" />
+    <link rel="stylesheet" href="lib/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preload" href="atlas.webp" as="image" />
+    <link rel="preload" href="photos/gc.webp" as="image" />
+  </head>
+  <body>
+    <header>
+      <button class="logo" data-do="home" aria-label="Volver al planificador">
+        <img src="brand.svg" alt="" /><b>USA <i>CROSSING</i></b
+        ><small>2027</small>
+      </button>
+      <nav id="nav"></nav>
+      <div id="actions" class="flex"></div>
+    </header>
+    <main>
+      <div id="map" aria-label="Mapa interactivo del itinerario"></div>
+      <div class="vignette"></div>
+      <aside id="left" class="panel"></aside>
+      <div id="find"></div>
+      <div id="tools"></div>
+      <aside id="right" class="panel"></aside>
+      <div id="play"></div>
+      <div id="credits"></div>
+      <div id="mapNotice"></div>
+    </main>
+    <footer id="stats"></footer>
+    <div id="mobile"></div>
+    <dialog id="modal"></dialog>
+    <dialog id="confirm"></dialog>
+    <div id="tip" role="status" aria-live="polite"></div>
+    <input hidden type="file" id="importer" accept=".json,application/json" />
+    <div id="print"></div>
+    <script src="lib/leaflet.js"></script>
+    <script src="lib/lucide.min.js"></script>
+    <script src="lib/lz-string.js"></script>
+    <script src="lib/qrcode.js"></script>
+    <script src="catalog.js"></script>
+    <script src="photos.js"></script>
+    <script src="climate.js"></script>
+    <script src="roads.js"></script>
+    <script src="engine.js"></script>
+    <script src="storage.js"></script>
+    <script src="map.js"></script>
+    <script src="app.js"></script>
+    <script src="views.js"></script>
+    <script src="actions.js"></script>
+  </body>
+</html>
